@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Enigma_Local")(type "KiCad")(uri "${KIPRJMOD}/lib/Enigma_Local.kicad_sym")(options "")(descr "Project-local symbols for Enigma Cube Mainboard"))
+  (lib (name "SMD-8503-3627-16Ω")(type "KiCad")(uri "${KIPRJMOD}/lib/SMD-8503-3627-16Ω.kicad_sym")(options "")(descr "Buzzer symbol copied from NX-ISD"))
+)

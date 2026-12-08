@@ -1,0 +1,23 @@
+# Draw.io temporary & backup files
+*.drawio.bkp
+*.bkp
+.$*
+~$*
+
+# KiCad backups, locks, caches & history
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_prl
+*.lck
+*.bak
+*.tmp
+fp-info-cache
+.history/
+_autosave-*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

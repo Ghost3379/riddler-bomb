@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Enigma_Local")(type "KiCad")(uri "${KIPRJMOD}/lib/Enigma_Local.pretty")(options "")(descr "Project-local footprints for Enigma Cube Mainboard"))
+)
