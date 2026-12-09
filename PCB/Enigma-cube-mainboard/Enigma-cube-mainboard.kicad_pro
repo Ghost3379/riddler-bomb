@@ -826,7 +826,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Enigma-cube-mainboard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
