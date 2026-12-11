@@ -9697,7 +9697,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "3.5"
+		(gr_text "3,5"
 			(at 170.6 71.75 90)
 			(layer "Dwgs.User")
 			(uuid "5882709f-242d-4047-a0fd-d3ca57894192")
@@ -9735,7 +9735,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "3.5"
+		(gr_text "3,5"
 			(at 176.25 66.25 0)
 			(layer "Dwgs.User")
 			(uuid "db00e439-2f01-4fe9-b4d6-7e0efde2ee10")

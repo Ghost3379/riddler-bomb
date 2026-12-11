@@ -1,0 +1,12 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+A1,Adafruit_Feather,1,Adafruit_Feather_M0_Express,
+B1,BUZ-SMD_4P-L8.5-W8.5-BR-1,1,SMD-8503-3627-16Ω,C2685545
+D3,D_SOD-523,1,1N4148WT,
+"J1, J2",PinSocket_1x05_P2.54mm_Vertical,2,Conn_01x05_Socket,
+J3,PinSocket_1x03_P2.54mm_Vertical,1,Conn_01x03_Socket,
+Q3,SOT-23,1,ZXMN3B14FTA,
+"R1, R2, R3, R4, R5, R6, R7, R8, R9",0603,9,R_Small,
+R23,0402,1,220,
+R24,0402,1,10k,
+SW1,SW_DIP_SPSTx04_Slide_6.7x11.72mm_W7.62mm_P2.54mm_LowProfile,1,SW_DIP_x04,
+U1,LTS-3403LE,1,LTS-3403LE,
